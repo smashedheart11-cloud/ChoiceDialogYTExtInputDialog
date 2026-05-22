@@ -6,19 +6,17 @@ import javafx.stage.Stage;
 import EjemploChoiceYTextInputDialog.View.VistaTaquilla;
 import EjemploChoiceYTextInputDialog.Control.ControlTaquilla;
 
-import javax.naming.ldap.Control;
-
 public class Main extends Application {
 
     @Override
     public void start(Stage primaryStage) {
-        // 1. Instanciamos la Vista
+        // instanciamos la Vista
         VistaTaquilla vista = new VistaTaquilla();
 
-        // 2. Instanciamos el Controlador y le inyectamos la Vista
+        // instanciamos el controlador y le inyectamos la vista
         ControlTaquilla controlador = new ControlTaquilla(vista);
 
-        // 3. Montamos todo en la ventana
+        // montamos todo en la ventana
         Scene scene = new Scene(vista.getRoot(), 350, 250);
         primaryStage.setTitle("Sistema de Boletos MVC");
         primaryStage.setScene(scene);
